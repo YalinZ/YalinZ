@@ -61,6 +61,16 @@ Here are some selected projects demonstrating clinical/business deployment and a
 
 ---
 
+### ✍️ Tech Writing & Knowledge Sharing
+
+I am passionate about breaking down complex data concepts and sharing hands-on technical tutorials with the developer community. Over my years of lecturing and blogging, I have cultivated a strong foundation for knowledge sharing:
+- 📝 **CSDN Technical Blog (600+ Followers | 20k+ Reads)**: My primary hub for sharing production-grade guides on Python data pipelines, SQL optimizations, machine learning models, and cloud computing. [👉 Visit CSDN Profile](https://blog.csdn.net/AveryHzzz?spm=1000.2115.3001.5343)
+- 📢 **WeChat Official Account**: Self-driven technical content creation focusing on Health Data Science methodologies and AI-assisted workflows for researchers.
+
+> *“Teaching is learning twice — translating complex code and biostatistics into clear, actionable knowledge.”*
+
+---
+
 ## 📬 Contact & Connect
 
 If you are looking for a Health Data Scientist who bridges the gap between medicine and engineering, let's connect!
@@ -118,6 +128,16 @@ If you are looking for a Health Data Scientist who bridges the gap between medic
 | 📊 **[healthDataScience_learningProject](https://github.com/YalinZ/healthDataScience_learningProject)** | Python, R, SQL, Tidyverse | **端到端健康数据科学与生存分析管道**<br>覆盖医学统计学、流行病学建模与电子病历（EHR）生存分析（Cox 比例风险模型、Kaplan-Meier 估算）。实现了多源异构患者队列数据清洗的自动化，支持疾病诊断编码（ICD-10）标准化映射，并构建了用于患者风险分层与预后预测的交互式分析面板。 |
 | 🗓️ **[ClassroomBooking_V1.0_-\_-](https://github.com/YalinZ/ClassroomBooking_V1.0_-_-_)** | Python, SQL, Git | **高校学术资源优化与智能排课预约引擎**<br>一款面向教育/科研机构的高可靠性、高并发学术资源与教室预约管理系统。引入了多约束条件求解算法，解决空间与时间维度的预约冲突，实现复杂教学场景下的资源自动化调配，大幅提升管理效率并降低系统时延。 |
 | 📈 **[algorithm-dependence-analysis](https://github.com/YalinZ/algorithm-dependence-analysis)** | Python, 数据结构与算法 | **算法依赖与高并发数据流瓶颈分析器**<br>一款专门用于量化评估和监控大规模数据处理流水线中算法依赖与耦合程度的诊断框架。提供系统性能画像工具，可视化展现任务执行链路，帮助开发人员精准定位计算瓶颈，从而针对性地优化高并发数据工程任务的执行效率。 |
+
+---
+
+### ✍️ 技术写作与知识分享
+
+我热衷于拆解复杂的数据科学概念，并在开发者社区中分享实战技术教程。多年的高校授课与博客沉淀让我积累了良好的社区影响力：
+- 📝 **CSDN 技术博客 (600+ 关注者 | 万级阅读量)**：系统性分享 Python 数据处理管道、SQL 性能优化、机器学习(ML)与深度学习、以及云原生计算教程。[👉 访问 CSDN 主页](https://blog.csdn.net/AveryHzzz?spm=1000.2115.3001.5343)
+- 📢 **微信公众号**：个人原创技术自媒体，专注分享健康数据科学（HDS）前沿方法论、临床统计学以及 AI 辅助科研与效率工具。
+
+> *“教学相长 —— 致力于将复杂的代码与统计学模型，转化为清晰、可落地的实战知识。”*
 
 ---
 
