@@ -18,7 +18,7 @@ I am a **Health Data Scientist** holding an **MSc in Health Data Science from th
 - 🎓 **MSc in Health Data Science** | University of New South Wales (UNSW)
 - 🏆 **Credentials**: SAS Certified Specialist | Middle-Level Database System Engineer (中级数据库系统工程师)
 - 🚀 **Leadership & Teaching**: 1,500+ hours of university-level lecturing and hands-on project lead experience, steering technical execution and aligning cross-functional clinical/engineering teams.
-- 🔬 **Interests**: Clinical NLP, Retrieval-Augmented Generation (RAG) in Healthcare, Survival Analysis, and EHR (Electronic Health Record) Data Pipelines (OMOP CDM / FHIR).
+- 🔬 **Interests**: Clinical NLP, Retrieval-Augmented Generation (RAG) in Healthcare, Survival Analysis, and EHR (Electronic Health Record) Data Pipelines.
 
 ---
 
@@ -88,7 +88,7 @@ If you are looking for a Health Data Scientist who bridges the gap between medic
 - 🎓 **硕士学历**：新南威尔士大学 (UNSW) - 医疗数据科学硕士 (MSc in Health Data Science)
 - 🏆 **专业资质**：SAS Certified Specialist 认证 | 国家中级数据库系统工程师
 - 🚀 **项目管理与教学**：拥有 **1500+ 小时**的高校教学与项目 Lead 经验，擅长带领技术研发、跨部门（临床与工程）沟通并推进复杂项目的敏捷落地。
-- 🔬 **研究与实战兴趣**：医学自然语言处理 (Clinical NLP)、医疗领域检索增强生成 (Med-RAG)、生存分析 (Survival Analysis)、电子病历 (EHR) 数据治理与管道构建 (OMOP CDM / FHIR)。
+- 🔬 **研究与实战兴趣**：医学自然语言处理 (Clinical NLP)、医疗领域检索增强生成 (Med-RAG)、生存分析 (Survival Analysis)、电子病历 (EHR) 数据治理与管道构建。
 
 ---
 
